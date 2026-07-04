@@ -1,0 +1,297 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Allura", cursive;
+}
+
+body {
+    background-color: #F5F2EB;
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    min-height: 100vh;
+}
+
+
+.TopoGrid {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-items: center;
+    background-color: #2D3436;
+    text-align: center;
+    padding: 0px 500px;
+    height: 170px;
+}
+
+.Logo>img {
+    width: 200px;
+    height: auto;
+}
+
+.NavTextos>ul {
+    display: flex;
+    justify-content: flex-end;
+    list-style: none;
+    gap: 55px;
+    font-weight: 400;
+    font-size: 32px;
+}
+
+ul>li>a {
+    text-decoration: none;
+    color: white;
+}
+
+.NavTextos a:hover {
+    color: #FFC8C3;
+    text-decoration: underline;
+    transition: 0.4s;
+}
+
+.nav-link {
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: #7D8464;
+    text-decoration: underline;
+}
+
+
+.GradeProdutos {
+    display: grid;
+    grid-template-columns: repeat(3, 341px);
+    gap: 60px 40px;
+    justify-content: center;
+    margin: 60px auto;
+    width: 100%;
+}
+
+
+
+
+.FundoCinza {
+    background-color: #D9D9D9;
+    width: 341px;
+    height: 468px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    padding: 35px 20px;
+}
+
+.bolo1Loja>img {
+    width: 277px;
+    height: 194px;
+    transition: transform 0.5s ease;
+}
+
+.bolo1Loja>img:hover {
+    transform: scale(1.1);
+}
+
+.TextoBolLoja {
+    text-align: center;
+}
+
+.TextoBolLoja h2 {
+    font-size: 22px;
+    font-weight: normal;
+    line-height: 1.3;
+}
+
+.preçoLoJa1 {
+    font-size: 30px;
+    color: white;
+}
+
+
+.FundoCinza2 {
+    background-color: #D9D9D9;
+    width: 341px;
+    height: 468px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    padding: 35px 20px;
+}
+
+.bolo1Loja2>img {
+    width: 291px;
+    height: 194px;
+    transition: transform 0.5s ease;
+}
+
+
+.bolo1Loja2>img:hover {
+    transform: scale(1.1);
+}
+
+.TextoBolLoja2 {
+    text-align: center;
+}
+
+.TextoBolLoja2 h2 {
+    font-size: 22px;
+    font-weight: normal;
+    line-height: 1.3;
+}
+
+.preçoLoJa2 {
+    font-size: 30px;
+    color: white;
+}
+
+
+.FundoCinza3 {
+    background-color: #D9D9D9;
+    width: 341px;
+    height: 468px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    padding: 35px 20px;
+}
+
+.bolo1Loja3>img {
+    width: 291px;
+    height: 194px;
+    transition: transform 0.5s ease;
+}
+
+
+.bolo1Loja3>img:hover {
+    transform: scale(1.1);
+}
+
+.TextoBolLoja3 {
+    text-align: center;
+}
+
+.TextoBolLoja3 h2 {
+    font-size: 22px;
+    font-weight: normal;
+    line-height: 1.3;
+}
+
+.preçoLoJa3 {
+    font-size: 30px;
+    color: white;
+}
+
+
+.FundoCinza4 {
+    background-color: #D9D9D9;
+    width: 341px;
+    height: 468px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    padding: 35px 20px;
+}
+
+.bolo1Loja4>img {
+    width: 288px;
+    height: 194px;
+    transition: transform 0.5s ease;
+}
+
+
+.bolo1Loja4>img:hover {
+    transform: scale(1.1);
+}
+
+.TextoBolLoja4 {
+    text-align: center;
+}
+
+.TextoBolLoja4 h2 {
+    font-size: 22px;
+    font-weight: normal;
+    line-height: 1.3;
+}
+
+.preçoLoJa4 {
+    font-size: 30px;
+    color: white;
+}
+
+
+.FundoCinza5 {
+    background-color: #D9D9D9;
+    width: 341px;
+    height: 468px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    padding: 35px 20px;
+}
+
+.bolo1Loja5>img {
+    width: 288px;
+    height: 194px;
+    transition: transform 0.5s ease;
+}
+
+
+.bolo1Loja5>img:hover {
+    transform: scale(1.1);
+}
+
+.TextoBolLoja5 {
+    text-align: center;
+}
+
+.TextoBolLoja5 h2 {
+    font-size: 22px;
+    font-weight: normal;
+    line-height: 1.3;
+}
+
+.preçoLoJa5 {
+    font-size: 30px;
+    color: white;
+}
+
+
+.FundoCinza6 {
+    background-color: #D9D9D9;
+    width: 341px;
+    height: 468px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    padding: 35px 20px;
+}
+
+.bolo1Loja6>img {
+    width: 300px;
+    height: 194px;
+    transition: transform 0.5s ease;
+}
+
+
+.bolo1Loja6>img:hover {
+    transform: scale(1.1);
+}
+
+.TextoBolLoja6 {
+    text-align: center;
+}
+
+.TextoBolLoja6 h2 {
+    font-size: 22px;
+    font-weight: normal;
+    line-height: 1.3;
+}
+
+.preçoLoJa6 {
+    font-size: 30px;
+    color: white;
+}

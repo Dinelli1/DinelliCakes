@@ -1,0 +1,172 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Allura", cursive;
+}
+
+body {
+    background-color: #F5F2EB;
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    min-height: 100vh;
+}
+
+
+.TopoGrid {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-items: center;
+    background-color: #2D3436;
+    text-align: center;
+    padding: 0px 500px;
+    height: 170px;
+}
+
+.Logo>img {
+    width: 200px;
+    height: auto;
+}
+
+.NavTextos>ul {
+    display: flex;
+    justify-content: flex-end;
+    list-style: none;
+    gap: 55px;
+    font-weight: 400;
+    font-size: 32px;
+}
+
+ul>li>a {
+    text-decoration: none;
+    color: white;
+}
+
+
+.ConteudoPrincipal {
+    display: grid;
+    justify-content: center;
+    justify-items: center;
+    padding: 50px 20px;
+    gap: 35px;
+}
+
+.TituloPagina {
+    font-size: 75px;
+    color: #7D8464;
+    font-weight: normal;
+}
+
+.QuadradoVerdeCarrinho {
+    width: 650px;
+    background-color: #D6E2AB;
+    border-radius: 40px;
+    display: flex;
+    flex-direction: column;
+    padding: 40px;
+    gap: 25px;
+}
+
+
+.ItemCarrinho {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+    gap: 20px;
+}
+
+.FotoItem {
+    width: 70px;
+    height: 70px;
+    border-radius: 15px;
+    object-fit: cover;
+}
+
+.NomeItem,
+.PrecoItem {
+    font-size: 35px;
+    color: #2D3436;
+}
+
+.PrecoItem {
+    font-weight: bold;
+}
+
+
+.LinhaDivisoria {
+    height: 2px;
+    background-color: rgba(0, 0, 0, 0.15);
+    width: 100%;
+    margin: 10px 0;
+}
+
+
+.TotalCarrinho {
+    display: flex;
+    justify-content: space-between;
+    font-size: 42px;
+    color: #2D3436;
+}
+
+
+.ContainerBotoes {
+    display: flex;
+    gap: 30px;
+}
+
+.BotaoVoltar,
+.BotaoFinalizar {
+    width: 250px;
+    height: 74px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.BotaoVoltar {
+    background-color: #D6E2AB;
+}
+
+
+.BotaoFinalizar {
+    background-color: #FFC8C3;
+    border: 1px solid #2D3436;
+}
+
+.ContainerBotoes a {
+    text-decoration: none;
+    color: #2D3436;
+    font-size: 38px;
+}
+
+
+.RodaP {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    align-items: center;
+    justify-items: center;
+    background-color: #2D3436;
+    padding: 40px 20px;
+}
+
+.logo2>img {
+    width: 200px;
+    height: auto;
+}
+
+.icons1 {
+    display: flex;
+    gap: 20px;
+}
+
+.icons1>img {
+    width: 38px;
+    height: 38px;
+}
+
+.ConjuntoFoto>img {
+    width: 300px;
+    height: auto;
+}

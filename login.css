@@ -1,0 +1,155 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Allura", cursive;
+}
+
+body {
+    background-color: #F5F2EB;
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    min-height: 100vh;
+}
+
+.TopoGrid {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-items: center;
+    background-color: #2D3436;
+    text-align: center;
+    padding: 0px 500px;
+    height: 170px;
+}
+
+.Logo>img {
+    width: 200px;
+    height: auto;
+}
+
+.NavTextos>ul {
+    display: flex;
+    justify-content: flex-end;
+    list-style: none;
+    gap: 55px;
+    font-weight: 400;
+    font-size: 32px;
+}
+
+ul>li>a {
+    text-decoration: none;
+    color: white;
+}
+
+.NavTextos a:hover {
+    color: #FFC8C3;
+    text-decoration: underline;
+    transition: 0.4s;
+}
+
+.nav-link {
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: #7D8464;
+    text-decoration: underline;
+}
+
+.ConteudoPrincipal {
+    display: grid;
+    justify-content: center;
+    justify-items: center;
+    padding: 50px 20px;
+    gap: 35px;
+}
+
+.TituloPagina {
+    font-size: 75px;
+    color: #7D8464;
+    font-weight: normal;
+}
+
+.QuadradoVerdeLogin {
+    width: 493px;
+    height: 470px;
+    
+    background-color: #D6E2AB;
+    border-radius: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding-left: 60px;
+    gap: 25px;
+}
+
+
+.input {
+    width: 279px;
+    height: 58px;
+    border-radius: 20px;
+    font-size: 30px;
+    background-color: #FFC8C3;
+    border: 1px solid black;
+    padding-left: 15px;
+    margin-left: 45px;
+}
+
+
+.input2,
+.input3 {
+    width: 366px;
+    height: 58px;
+    border-radius: 20px;
+    font-size: 30px;
+    background-color: #FFC8C3;
+    border: 1px solid black;
+    padding-left: 15px;
+}
+
+.BotaoInicio {
+    width: 388px;
+    height: 74px;
+    background-color: #D6E2AB;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.BotaoInicio a {
+    text-decoration: none;
+    color: #2D3436;
+    font-size: 42px;
+}
+
+.RodaP {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    align-items: center;
+    justify-items: center;
+    background-color: #2D3436;
+    padding: 40px 20px;
+}
+
+.logo2>img {
+    width: 200px;
+    height: auto;
+}
+
+.icons1 {
+    display: flex;
+    gap: 20px;
+}
+
+.icons1>img {
+    width: 38px;
+    height: 38px;
+}
+
+.ConjuntoFoto>img {
+    width: 300px;
+    height: auto;
+}
